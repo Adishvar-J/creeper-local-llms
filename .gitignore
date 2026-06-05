@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+# Jupyter Notebook
+.ipynb_checkpoints/
+# VS Code
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Model Files
+my-models/
+*.h5
+*.pt
+*.gguf
+*.ggsf
+*.bin
+*.safetensors

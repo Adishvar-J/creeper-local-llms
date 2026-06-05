@@ -1,0 +1,20 @@
+{
+    "models":{
+        "whisper-small":{
+            "type": "speech-to-text",
+            "loader": "openai-whisper",
+            "model-id": "small",
+            "model-path": "./my-models/whisper/",
+            "input": "audio",
+            "description": "Whisper small - English speech to text"
+        },
+        "text-model-example":{
+            "type": "text-generation",
+            "loader": "transformers",
+            "task": "text-generation",
+            "model-path": "./my-models/text-gen/",
+            "input": "text",
+            "description": "Local LLM textgeneration."
+        }
+    }
+}
